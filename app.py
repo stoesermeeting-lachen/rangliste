@@ -23,7 +23,7 @@ def init_connection():
 try:
     client = init_connection()
     # Ersetze dies mit dem exakten Namen deines Google Sheets
-    sheet = client.open("Wettkampf_Resultate").worksheet("Resultate")
+    sheet = client.open("Stössermeeting").worksheet("Resultate")
 except Exception as e:
     st.error(f"Fehler bei der Verbindung zu Google Sheets: {e}")
     st.info("Bitte überprüfe deine Streamlit Secrets (gcloud).")
